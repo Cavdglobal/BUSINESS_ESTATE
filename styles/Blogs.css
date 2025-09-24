@@ -1,0 +1,650 @@
+@import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Lora:ital,wght@0,400..700;1,400..700&family=Monsieur+La+Doulaise&family=Petit+Formal+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Style+Script&family=Tangerine:wght@400;700&family=Teko:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+header {
+    .Dhead {
+        #headP {
+            padding: 0;
+            margin: 0;
+            background-color: rgb(6, 25, 70);
+
+            .headPc {
+                display: flex;
+                padding-left: 18px;
+                gap: 13px;
+
+                #ion {
+                    border: thin solid rgb(50, 52, 53);
+                    width: 50px;
+                    height: 50px;
+                    padding: 15px;
+                    border-radius: 50%;
+
+                    ion-icon {
+                        color: rgb(255, 255, 255);
+                        width: 20px;
+                        height: 20px;
+                    }
+                }
+
+                .headPc_para {
+                    padding-top: 10px;
+
+                    p {
+                        line-height: 8px;
+                        color: rgb(96, 166, 30);
+                        font-size: small;
+
+                        span {
+                            color: rgb(235, 241, 255);
+                        }
+                    }
+
+                    #p_2 {
+                        color: rgb(181, 177, 180);
+                    }
+                }
+            }
+        }
+
+        #headNav {
+            background-color: rgb(4, 13, 38);
+            z-index: 1000;
+
+            nav {
+                .container-fluid {
+                    h3 {
+                        margin-block: 30px;
+                        font-size: 30px;
+                        color: rgb(235, 241, 255);
+                        font-family: "lora", serif;
+                        line-height: 16px;
+
+                        span {
+                            color: rgb(96, 166, 30);
+                            font-size: 14px;
+                        }
+                    }
+
+                    #collapsibleNavbar {
+                        ul {
+                            li {
+                                .nav-link {
+                                    color: rgb(255, 255, 255);
+                                    font-size: medium;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    #carol {
+        height: 65vh;
+
+        #demo {
+            .carousel-indicators {
+                button {}
+            }
+
+            .carousel-inner {
+                .carousel-item {
+                    img {
+                        height: 65vh;
+                    }
+
+                    .carousel-caption {
+                        p {
+                            margin-top: 0;
+
+                            a {
+                                color: rgb(235, 241, 255);
+                                text-decoration: none;
+
+                                ion-icon {
+                                    width: 15px;
+                                    height: 10px;
+                                }
+                                &:hover{
+                                    color: rgb(96, 166, 30);
+                                    transition: all 1.5m ease-in-out;
+                                }
+                            }
+                            ion-icon {
+                                    width: 15px;
+                                    height: 10px;
+                                }
+                        }
+
+                        h3 {
+                            font-size: 40px;
+                            font-family: "lora", serif;
+                            color: rgb(235, 241, 255);
+                            margin-bottom: 200px !important;
+                        }
+                    }
+                }
+            }
+
+        }
+    }
+}
+
+#headNav {
+    z-index: 1030;
+}
+
+body.nav-fixed-padding {
+    padding-top: var(--nav-h, 0px);
+}
+
+section {
+    .container {
+        background-color: rgb(234, 228, 234);
+
+        .row {
+            .col-md-3 {
+                border-radius: 5px;
+                background-color: #fff;
+                margin-bottom: 20px;
+                width: 99%;
+                margin-block: 20px ;
+                padding: 0;
+                object-fit: contain;
+                overflow: hidden;
+
+                &:hover {
+                    box-shadow: 0 0 20px rgb(96, 166, 30);
+                    transform: translateY(-5px);
+                }
+
+                .blog_grid {
+                    height: 300px;
+                    width: 100%;
+                    transition: all 0.3s ease;
+                    text-align: center;
+
+                    img {
+                        height: 100%;
+                        width: 100%;
+                        object-fit: cover;
+                         filter: brightness(80%);
+                        &:hover{
+                            filter: none;
+                        }
+                    }
+
+                    p {
+                        color: rgb(180, 183, 191);
+                        font-size: 19.5px;
+                        font-family: "lora", serif;
+                        padding-inline: 10px;
+                        margin-top: 30px;
+
+                        a {
+                            color: rgb(96, 166, 30);
+                            text-decoration: none;
+                        }
+                    }
+
+                    h3 {
+                        font-family: "lora", serif;
+                        font-size: 30px;
+                        font-weight: 600;
+                        margin-block: 20px;
+                    }
+                }
+
+            }
+
+        }
+
+        .but {
+            margin-block: 50px;
+            width: 90%;
+            margin-left: 25px;
+            button {
+                color: black;
+                border: none;
+                padding: auto;
+                border-radius: 5px;
+                transition: all 0.3s ease;
+                height: 40px;
+                width: 40px;
+                font-size: 17px;
+                
+                &:hover {
+                    background-color: rgb(96, 166, 30);
+                    color: #fff;
+                }
+                a {
+                    text-decoration: none;
+                    color: inherit;
+
+                    &:hover {
+                        color: #fff;
+                    }
+                }
+            }
+        }
+    }
+}
+
+footer {
+    background-color: rgb(6, 16, 41);
+    padding: 10px 10px;
+
+    #foot_parent {
+        display: flex;
+        flex-direction: column;
+
+        .foot_child {
+            height: 350px;
+        }
+
+        .child1 {
+            h3 {
+                margin-block: 30px;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+
+                span {
+                    color: rgb(96, 166, 30);
+                }
+            }
+
+            p {
+                color: rgb(180, 183, 191);
+                font-size: 19.5px;
+                line-height: 25px;
+                text-align: left;
+            }
+
+            a {
+                margin-inline: 5px;
+                text-decoration: none;
+
+                ion-icon {
+                    height: 18px;
+                    width: 18px;
+                    padding: 10px 10px;
+                    border-radius: 50%;
+                    margin-block: 10px;
+                    color: rgb(255, 255, 255);
+                    background-color: rgb(96, 166, 30);
+                    transition: all 450ms ease-in-out;
+
+                    &:hover {
+                        transform: rotate(360deg);
+                        box-shadow: 0 0 20px rgb(255, 255, 255);
+
+                    }
+                }
+            }
+        }
+
+        & :nth-child(2) {
+            h3 {
+                margin-bottom: 10px;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+            }
+
+            ul {
+                list-style: none;
+                margin: 0 !important;
+                padding: 0 !important;
+
+                li {
+                    color: rgb(180, 183, 191);
+                    font-size: 19.5px;
+                    line-height: 45px;
+                    text-align: start;
+
+                    a {
+                        color: rgb(180, 183, 191);
+                        text-decoration: none;
+                        font-size: 19.5px;
+                        line-height: 30px;
+                    }
+
+                    &:hover a {
+                        color: rgb(96, 166, 30);
+                        transition: all 1.5s ease-in-out;
+                    }
+                }
+
+            }
+
+        }
+
+        .child3 {
+            height: 300px;
+
+            h3 {
+                margin-block: 25px;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+            }
+
+            ul {
+                list-style: none;
+                margin: 0 !important;
+                padding: 0 !important;
+
+                li {
+                    color: rgb(180, 183, 191);
+                    font-size: 19.5px;
+                    line-height: 45px;
+
+                    a {
+                        color: rgb(180, 183, 191);
+                        text-decoration: none;
+                        font-size: 19.5px;
+                        line-height: 30px;
+                    }
+
+                    &:hover a {
+                        color: rgb(96, 166, 30);
+                        transition: all 1.5s ease-in-out;
+                    }
+                }
+
+            }
+        }
+
+        .child4 {
+            h3 {
+                margin-block: 25px;
+                font-size: 30px;
+                color: rgb(235, 241, 255);
+                font-family: "lora", serif;
+            }
+
+            p {
+                ion-icon {
+                    color: rgb(96, 166, 30);
+                    font-size: 20px;
+                }
+
+                a {
+                    color: rgb(235, 241, 255);
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+
+    #pato {
+        color: rgb(181, 177, 180);
+        font-size: 15px;
+        line-height: 30px;
+        text-align: center;
+        margin-block: 20px;
+        height: 110px;
+        padding-top: 45px;
+        background-color: rgb(5, 13, 33);
+
+        span {
+            a {
+                color: rgb(181, 177, 180);
+                text-decoration: none;
+            }
+
+            &:hover a {
+                color: rgb(96, 166, 30);
+                transition: all 1.5s ease-in-out;
+            }
+        }
+
+        ion-icon {
+            position: relative;
+            top: 5px;
+            color: rgb(96, 166, 30);
+        }
+    }
+}
+
+@media screen and (min-width:768px) {
+    footer {
+        height: 600px;
+        padding-inline: 70px;
+        padding-top: 50px;
+
+        #foot_parent {
+            flex-direction: row;
+            justify-content: center;
+            height: 420px;
+
+            .foot_child {
+                height: 500px;
+                width: 300px;
+
+                h3 {
+                    font-size: 25px;
+                    margin-bottom: 20px;
+                    margin-top: 40px;
+
+                    span {
+                        font-size: 12px;
+                    }
+                }
+
+                a {
+                    ion-icon {}
+                }
+
+                p {
+                    text-align: start;
+                    font-size: 15px;
+                }
+            }
+
+            & :nth-child(2) {
+                width: 250px;
+
+                h3 {
+                    margin-bottom: 10px;
+                    font-size: 30px;
+                    color: rgb(235, 241, 255);
+                    font-family: "lora", serif;
+                }
+
+                ul {
+                    list-style: none;
+                    margin: 0 !important;
+                    padding: 0 !important;
+
+                    li {
+                        font-size: 14px;
+
+                        a {
+                            font-size: 15.5px;
+                        }
+
+                        &:hover a {}
+                    }
+
+                }
+
+            }
+
+            .child3 {
+                width: 250px;
+
+                h3 {}
+
+                ul {
+
+                    li {
+                        font-size: 14px;
+
+                        a {
+                            font-size: 15.5px;
+                        }
+
+                        &:hover a {}
+                    }
+
+                }
+            }
+        }
+
+        #pato {
+            height: 110px;
+            padding-top: 45px;
+            background-color: rgb(5, 13, 33);
+
+            span {
+                a {}
+
+                &:hover a {}
+            }
+
+            ion-icon {}
+        }
+    }
+
+    header {
+        #headP {
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: space-evenly;
+            flex-direction: row;
+
+            .headPc {
+                display: flex;
+                padding: 20px;
+
+                #ion {
+                    width: 50px;
+
+                    ion-icon {
+                        color: rgb(96, 166, 30);
+                        width: 20px;
+                        height: 20px;
+                    }
+                }
+
+                .headPc_para {
+                    p {
+                        span {}
+                    }
+                }
+            }
+        }
+
+        #headNav {
+            nav {
+                height: 85px;
+
+                .container-fluid {
+                    .navbar-brand {
+                        span {}
+                    }
+
+                    #collapsibleNavbar {
+                        ul {
+                            margin-left: 55%;
+                            display: flex;
+                            gap: 50px;
+
+                            li {
+                                .nav-link {
+                                    color: rgb(210, 204, 210) !important;
+                                    font-family: "lora", serif;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        #carol {
+            height: 90vh;
+
+            #demo {
+                .carousel-indicators {
+                    button {}
+                }
+
+                .carousel-inner {
+                    .carousel-item {
+                        img {
+                            height: 90vh;
+                        }
+
+                        .carousel-caption {
+                            h3 {
+                                width: 60%;
+                                font-size: 80px;
+                                margin: auto;
+                                margin-bottom: 50px;
+                            }
+
+                            p {
+                                width: 60%;
+                                margin: auto;
+                                margin-bottom: 90px;
+                            }
+
+                            button {
+                                margin-bottom: 50px;
+                            }
+                        }
+                    }
+                }
+
+            }
+        }
+    }
+    section {
+            background-color: rgb(234, 228, 234);
+    .container {
+        background-color: rgb(234, 228, 234);
+
+        .row {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            .col-md-3 {
+                width: 300px;
+                .blog_grid {
+                    border-radius: 5px;
+                    img { 
+                    }
+                    p {
+                        font-size: 15px;
+                        a {
+                        }
+                    }
+
+                    h3 {
+                      font-size: 25px;
+                      padding-inline: 15px; 
+                    }
+                }
+
+            }
+
+        }
+
+        .but {
+            margin-bottom: 0;
+            button {
+            }
+        }
+    }
+}
+}
